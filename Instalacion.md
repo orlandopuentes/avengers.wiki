@@ -3,4 +3,4 @@
 1. xxxx
 2. xxxx
 
-Luego `npm install
+Luego `npm install`
